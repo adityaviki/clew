@@ -1,0 +1,42 @@
+{
+  "name": "learning-harness",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Learn by asking: hierarchical questions and answers you can keep in view.",
+  "type": "module",
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "dev:web": "vite",
+    "build": "npm run typecheck && electron-vite build",
+    "build:web": "vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "update-models": "node scripts/update-models-snapshot.mjs"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.119",
+    "@ai-sdk/google": "^4.0.138",
+    "@ai-sdk/groq": "^4.0.94",
+    "@ai-sdk/mistral": "^4.0.98",
+    "@ai-sdk/openai": "^4.0.133",
+    "@ai-sdk/openai-compatible": "^3.0.104",
+    "@ai-sdk/xai": "^5.0.61",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@openrouter/ai-sdk-provider": "^3.1.0",
+    "ai": "^7.1.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.7.0",
+    "electron-vite": "^6.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}
